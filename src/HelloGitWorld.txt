@@ -1,3 +1,11 @@
 Hello Git World
 
 this is a file use while my learing path of git hub and it is a part of my java developer jounery
+
+so we can commit the chnages without going to staging area by suing the following command
+
+    git commit -a -m "<message>"
+
+and if we want to work with the process to send the file to the staging file and then commit then follow the followig commands
+    git add <filename> // will add the file
+    git commit -m "<message>"
